@@ -159,13 +159,13 @@ export default function CrystallineArchive() {
   const fragments = useMemo(() => [
     {
       label: "Journey",
-      description: "Undergraduate Builder // CSE & Data Science Student // Founder of CampusConnect & JobNest",
+      description: "Software Engineer // Backend & AI Product Builder // Founder of CampusConnect & JobNest",
       angle: (0 / 6) * Math.PI * 2,
       color: "#34c759"
     },
     {
-      label: "Education",
-      description: "B.Tech in Computer Science & Engineering (Data Science) // Pragati Engineering College // Class of 2027",
+      label: "Focus",
+      description: "Backend systems // AI product development // Decision-support tooling shipped end-to-end",
       angle: (1 / 6) * Math.PI * 2,
       color: "#00ffff"
     },

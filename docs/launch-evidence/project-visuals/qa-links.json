@@ -1,0 +1,251 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "h1": 1,
+      "h1Text": "MadhuValurouthu",
+      "images": 9,
+      "undecoded": 4,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work",
+        "/work",
+        "/work/campusconnectco",
+        "/work/stylesaathi",
+        "/work/railway-ai",
+        "/work/ruchi",
+        "/work/railway-ai",
+        "/about",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact"
+      ],
+      "menuTrigger": true,
+      "nextLink": null,
+      "prevLink": null
+    },
+    {
+      "route": "/work",
+      "h1": 1,
+      "h1Text": "Work",
+      "images": 6,
+      "undecoded": 0,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work/campusconnectco",
+        "/work/railway-ai",
+        "/work/stylesaathi",
+        "/work/ruchi",
+        "/work/jobnest",
+        "/work/madhu-os",
+        "/contact"
+      ],
+      "menuTrigger": true,
+      "nextLink": null,
+      "prevLink": null
+    },
+    {
+      "route": "/about",
+      "h1": 1,
+      "h1Text": "Engineer first.Product always.",
+      "images": 5,
+      "undecoded": 0,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work",
+        "/work",
+        "/work/campusconnectco",
+        "/work/railway-ai",
+        "/work/stylesaathi",
+        "/work/ruchi"
+      ],
+      "menuTrigger": true,
+      "nextLink": null,
+      "prevLink": null
+    },
+    {
+      "route": "/work/campusconnectco",
+      "h1": 1,
+      "h1Text": "CampusConnectCo",
+      "images": 1,
+      "undecoded": 0,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work",
+        "/work",
+        "/work/railway-ai"
+      ],
+      "menuTrigger": true,
+      "nextLink": "/work/railway-ai",
+      "prevLink": null
+    },
+    {
+      "route": "/work/railway-ai",
+      "h1": 1,
+      "h1Text": "Railway AI (SIH 2025)",
+      "images": 5,
+      "undecoded": 4,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work",
+        "/work",
+        "/work/campusconnectco",
+        "/work/stylesaathi"
+      ],
+      "menuTrigger": true,
+      "nextLink": "/work/stylesaathi",
+      "prevLink": "/work/campusconnectco"
+    },
+    {
+      "route": "/work/stylesaathi",
+      "h1": 1,
+      "h1Text": "StyleSaathi",
+      "images": 4,
+      "undecoded": 3,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work",
+        "/work",
+        "/work/railway-ai",
+        "/work/ruchi"
+      ],
+      "menuTrigger": true,
+      "nextLink": "/work/ruchi",
+      "prevLink": "/work/railway-ai"
+    },
+    {
+      "route": "/work/ruchi",
+      "h1": 1,
+      "h1Text": "RUCHI",
+      "images": 2,
+      "undecoded": 1,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work",
+        "/work",
+        "/work/stylesaathi",
+        "/work/jobnest"
+      ],
+      "menuTrigger": true,
+      "nextLink": "/work/jobnest",
+      "prevLink": "/work/stylesaathi"
+    },
+    {
+      "route": "/work/jobnest",
+      "h1": 1,
+      "h1Text": "JobNest",
+      "images": 2,
+      "undecoded": 1,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work",
+        "/work",
+        "/work/ruchi",
+        "/work/madhu-os"
+      ],
+      "menuTrigger": true,
+      "nextLink": "/work/madhu-os",
+      "prevLink": "/work/ruchi"
+    },
+    {
+      "route": "/work/madhu-os",
+      "h1": 1,
+      "h1Text": "MADHU//OS",
+      "images": 2,
+      "undecoded": 1,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact",
+        "/work",
+        "/work",
+        "/work/jobnest"
+      ],
+      "menuTrigger": true,
+      "nextLink": null,
+      "prevLink": "/work/jobnest"
+    },
+    {
+      "route": "/contact",
+      "h1": 1,
+      "h1Text": "Let's talk",
+      "images": 1,
+      "undecoded": 0,
+      "hrefs": [
+        "/",
+        "/work",
+        "/about",
+        "/lab",
+        "/contact"
+      ],
+      "menuTrigger": true,
+      "nextLink": null,
+      "prevLink": null
+    }
+  ],
+  "menu": {
+    "before": {
+      "result": {
+        "type": "string",
+        "value": "false"
+      }
+    },
+    "open": {
+      "expanded": "true",
+      "dialog": true,
+      "activeInside": true,
+      "activeText": "",
+      "bodyOverflow": "hidden"
+    },
+    "afterEscape": {
+      "expanded": "false",
+      "dialog": false,
+      "focusReturned": true,
+      "bodyOverflow": "visible"
+    }
+  },
+  "links": {
+    "total": 11,
+    "failures": []
+  },
+  "next": {
+    "nextHref": "/work/railway-ai",
+    "nextPath": "/work/railway-ai",
+    "ok": true
+  }
+}

@@ -6,12 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "check:assets": "node scripts/check-assets.mjs",
+    "prebuild": "npm run check:assets"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.6.1",
     "@react-three/postprocessing": "^3.0.4",
+    "@tailwindcss/postcss": "^4.3.5",
     "@theatre/core": "^0.7.2",
     "@theatre/studio": "^0.7.2",
     "gsap": "^3.15.0",
@@ -20,6 +23,7 @@
     "next": "16.2.10",
     "react": "19.2.4",
     "react-dom": "19.2.4",
+    "tailwindcss": "^4.3.5",
     "three": "^0.185.1",
     "zustand": "^5.0.14"
   },

@@ -1,80 +1,202 @@
-/* Design Tokens & CSS Variables — design system v3 */
+/*
+  MADHU VALUROUTHU — Premium Crimson Editorial Design System
+  Dark backgrounds, crimson accent, condensed display typography
+  Enhanced for editorial excellence
+*/
 
 :root {
-  /* ── Canvas & Surfaces ─────────────────────────────── */
-  --bg-primary: #050507;
-  --bg-secondary: #0a0a0c;
-  --bg-card: rgba(10, 10, 12, 0.5);
+  /* ─── Color System ──────────────────────────────────────────────── */
 
-  /* ── Text hierarchy (warm neutrals) ────────────────── */
-  --text-primary: #f5f4f0;
-  --text-secondary: #a8a8ad;
-  --text-tertiary: #56565c;
+  /* Backgrounds — Deep charcoal progression */
+  --color-bg-primary: #080808;      /* Page background */
+  --color-bg-secondary: #0B090A;    /* Card/section backgrounds */
+  --color-bg-tertiary: #121010;     /* Elevated surfaces */
+  --color-bg-elevated: #1A1717;     /* Modals, drawers, overlays */
+  --color-bg-hero: #050505;         /* Hero deep black */
 
-  /* ── Accent system (one signal hue) ────────────────── */
-  /* Signal: precise cyan for interactive/technical moments */
-  --accent: #22d3ee;
-  --accent-cyan: #22d3ee;   /* legacy alias */
-  --color-cyan: #22d3ee;    /* legacy alias */
-  --accent-soft: rgba(34, 211, 238, 0.14);
+  /* Foregrounds — Warm white to muted gray */
+  --color-fg-primary: #FAFAFA;      /* Primary text, headings */
+  --color-fg-secondary: #D1D5DB;    /* Body copy */
+  --color-fg-muted: #9CA3AF;        /* Secondary labels, captions */
+  --color-fg-subtle: #838A95;       /* Meta, timestamps, disabled (AA on black) */
 
-  /* Brand dot: warm signal red — used sparingly, identity moments only */
-  --accent-dot: #ff4d2e;
+  /* Accent — Crimson */
+  --color-accent: #C7152B;          /* Deep crimson: surfaces, marks, display type */
+  --color-accent-text: #E5485E;     /* Legible crimson for small text on black (AA) */
+  --color-accent-hover: #E8243D;    /* Hover state */
+  --color-accent-active: #A01123;   /* Active/pressed */
+  --color-accent-muted: rgba(199, 21, 43, 0.12); /* Badges, subtle fills */
+  --color-accent-glow: rgba(199, 21, 43, 0.35);  /* Focus rings, glows */
+  --color-accent-dim: rgba(199, 21, 43, 0.06);   /* Subtle backgrounds */
 
-  /* Status hues (contextual, not decorative) */
-  --color-green: #10b981;
-  --color-gold: #facc15;
-  --color-purple: #8b5cf6;  /* legacy alias, case-study drawer */
+  /* Editorial extras — printed-poster palette */
+  --color-ivory: #EDE7DD;           /* Paper / inverted plates */
+  --color-ivory-dim: rgba(237, 231, 221, 0.62);
+  --color-ink: #0A0809;
+  --color-oxblood: #5E0C16;         /* Deep printed crimson field */
 
-  /* ── Glassmorphism ─────────────────────────────────── */
-  --glass-bg: rgba(255, 255, 255, 0.03);
-  --glass-border: rgba(255, 255, 255, 0.07);
-  --glass-blur: 20px;
-  --glass-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.8);
+  /* Borders — Subtle separation */
+  --color-border: #2A2626;          /* Default borders */
+  --color-border-strong: #3D3636;   /* Emphasized borders */
+  --color-border-accent: #C7152B;   /* Accent borders */
 
-  /* ── Layout & spacing ──────────────────────────────── */
-  --space-unit: 8px;
-  --space-xs: calc(var(--space-unit) * 1);
-  --space-sm: calc(var(--space-unit) * 2);
-  --space-md: calc(var(--space-unit) * 4);
-  --space-lg: calc(var(--space-unit) * 6);
-  --space-xl: calc(var(--space-unit) * 10);
+  /* Semantic — Status colors */
+  --color-success: #16A34A;
+  --color-success-muted: rgba(22, 163, 74, 0.12);
+  --color-warning: #F59E0B;
+  --color-warning-muted: rgba(245, 158, 11, 0.12);
+  --color-error: #DC2626;
+  --color-error-muted: rgba(220, 38, 38, 0.12);
+  --color-info: #2563EB;
+  --color-info-muted: rgba(37, 99, 235, 0.12);
 
-  /* Content measure: keeps line lengths readable */
-  --measure-narrow: 34ch;
-  --measure-wide: 62ch;
+  /* ─── Typography ─────────────────────────────────────────────────── */
 
-  /* ── Typography ────────────────────────────────────── */
-  /* Loaded in layout.tsx via next/font: */
-  /*   --font-display   → Space Grotesk  */
-  /*   --font-editorial → Fraunces       */
-  /*   --font-mono      → Geist Mono     */
-  --font-family-display: var(--font-display), "Space Grotesk", system-ui, sans-serif;
-  --font-family-body: var(--font-display), "Space Grotesk", system-ui, sans-serif;
-  --font-family-serif: var(--font-editorial), "Fraunces", Georgia, serif;
-  --font-family-mono: var(--font-mono), "Geist Mono", ui-monospace, monospace;
+  /* Font Families — Self-hosted via next/font */
+  --font-display: "Anton", "Arial Narrow", system-ui, sans-serif;     /* Poster headlines */
+  --font-body: "Geist", "Inter", system-ui, sans-serif;               /* Body copy, UI */
+  --font-serif: "Fraunces", "Georgia", serif;                         /* Editorial pulls, quotes */
+  --font-mono: "Geist Mono", "JetBrains Mono", "Fira Code", monospace; /* Code, metadata, technical */
 
-  /* Fluid editorial scale */
-  --text-display: clamp(2.6rem, 8vw, 6.2rem);
-  --text-headline: clamp(1.6rem, 4.5vw, 2.8rem);
-  --text-narrative: clamp(1.35rem, 4vw, 2.3rem);
-  --text-body: clamp(1rem, 1.4vw, 1.2rem);
-  --text-label: 0.72rem;
+  /* Fluid Type Scale — clamp(min, preferred, max) */
+  /* Display — Hero headlines, section titles — HEAVY CONDENSED */
+  --fs-display-hero: clamp(4.5rem, 12vw, 11rem);      /* Hero main — massive */
+  --fs-display-xl: clamp(3rem, 7vw, 6.5rem);          /* Section heroes */
+  --fs-display-lg: clamp(2.25rem, 4.6vw, 4.25rem);    /* Large section */
+  --fs-display-md: clamp(1.65rem, 3.2vw, 2.75rem);    /* Card titles */
+  --fs-display-sm: clamp(1.25rem, 2.4vw, 1.9rem);     /* Small display */
 
-  /* ── Z-Index hierarchy ─────────────────────────────── */
-  --z-canvas: 1;
-  --z-dom-scroll: 2;
-  --z-overlay-ui: 10;
-  --z-cmd-menu: 100;
-  --z-preloader: 1000;
+  /* Headings — Content hierarchy */
+  --fs-heading-xl: clamp(2rem, 4vw, 3rem);            /* H1 */
+  --fs-heading-lg: clamp(1.5rem, 3vw, 2.25rem);       /* H2 */
+  --fs-heading-md: clamp(1.25rem, 2.5vw, 1.75rem);    /* H3 */
+  --fs-heading-sm: clamp(1rem, 2vw, 1.25rem);         /* H4 */
 
-  /* ── Motion ────────────────────────────────────────── */
-  --transition-smooth: cubic-bezier(0.16, 1, 0.3, 1);
-  --duration-default: 0.6s;
+  /* Body — Reading text */
+  --fs-body-xl: 1.25rem;     /* Lead paragraphs */
+  --fs-body-lg: 1.125rem;    /* Lead paragraphs */
+  --fs-body: 1rem;           /* Default body */
+  --fs-body-sm: 0.875rem;    /* Small body */
+  --fs-meta: 0.75rem;        /* Metadata, labels */
+  --fs-caption: 0.6875rem;   /* Captions, legal */
+
+  /* Line Heights */
+  --line-none: 1;
+  --line-tight: 1.0;          /* Display headings - TIGHTER */
+  --line-snug: 1.15;          /* Headings */
+  --line-normal: 1.65;        /* Body copy */
+  --line-relaxed: 1.8;        /* Long-form reading */
+
+  /* Font Weights */
+  --weight-light: 300;
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-black: 800;
+
+  /* Letter Spacing — tight, but not so tight that Anton's caps collide */
+  --tracking-tightest: -0.02em;  /* Hero display */
+  --tracking-tight: -0.014em;    /* Display */
+  --tracking-snug: -0.008em;     /* Headings */
+  --tracking-normal: 0;          /* Body */
+  --tracking-wide: 0.05em;       /* UI labels, caps */
+  --tracking-wider: 0.1em;       /* Mono tags, uppercase */
+  --tracking-widest: 0.15em;     /* Micro labels */
+
+  /* ─── Spacing — 4px Base Unit ────────────────────────────────────── */
+  --space-0: 0;
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-7: 1.75rem;   /* 28px */
+  --space-8: 2rem;      /* 32px */
+  --space-9: 2.25rem;   /* 36px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-14: 3.5rem;   /* 56px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+  --space-32: 8rem;     /* 128px */
+
+  /* ─── Layout ─────────────────────────────────────────────────────── */
+  --container-narrow: 48rem;      /* 768px — Reading width */
+  --container-standard: 64rem;    /* 1024px — Standard content */
+  --container-wide: 88rem;        /* 1408px — Wide layouts (wider) */
+  --container-full: 100%;         /* Full viewport */
+
+  /* ─── Motion ─────────────────────────────────────────────────────── */
+  --duration-instant: 0ms;
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 350ms;
+  --duration-slower: 500ms;
+  --duration-slowest: 800ms;
+  --duration-entrance: 1200ms;    /* Hero entrance */
+
+  --ease-linear: linear;
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);           /* Material standard */
+  --ease-expressive: cubic-bezier(0.25, 0.46, 0.45, 0.94); /* Entrance/exit */
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);        /* Playful */
+  --ease-in: cubic-bezier(0.4, 0, 1, 1);
+  --ease-out: cubic-bezier(0, 0, 0.2, 1);
+  --ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ─── Z-Index ────────────────────────────────────────────────────── */
+  --z-bg: -1;
+  --z-base: 0;
+  --z-content: 10;
+  --z-sticky: 50;       /* Nav, headers */
+  --z-overlay: 100;     /* Modals, drawers */
+  --z-modal: 200;       /* Full-screen modals */
+  --z-toast: 300;       /* Toasts, notifications */
+  --z-tooltip: 400;     /* Tooltips */
+  --z-cmd-menu: 500;    /* Command menu (highest) */
+
+  /* ─── Border Radius ──────────────────────────────────────────────── */
+  --radius-none: 0;
+  --radius-sm: 0.25rem;   /* 4px */
+  --radius-md: 0.5rem;    /* 8px */
+  --radius-lg: 0.75rem;   /* 12px */
+  --radius-xl: 1rem;      /* 16px */
+  --radius-2xl: 1.5rem;   /* 24px */
+  --radius-full: 9999px;  /* Pills, badges */
+
+  /* ─── Shadows ────────────────────────────────────────────────────── */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 24px 48px rgba(0, 0, 0, 0.6);
+  --shadow-2xl: 0 48px 96px rgba(0, 0, 0, 0.7);
+  --shadow-glow: 0 0 32px var(--color-accent-glow);
+  --shadow-glow-lg: 0 0 64px var(--color-accent-glow);
+  --shadow-inner: inset 0 2px 4px rgba(0, 0, 0, 0.3);
+  --shadow-portrait: 0 32px 64px -12px rgba(0, 0, 0, 0.8), 0 0 80px -20px var(--color-accent-glow);
+
+  /* ─── Breakpoints (for reference — use CSS media queries) ────────── */
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
 }
 
-/* Respect users who prefer reduced motion */
+/* ─── Reduced Motion ───────────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-instant: 0ms;
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+    --duration-slower: 0ms;
+    --duration-slowest: 0ms;
+    --duration-entrance: 0ms;
+  }
+
   *,
   *::before,
   *::after {
@@ -82,5 +204,81 @@
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* ─── High Contrast ────────────────────────────────────────────────── */
+@media (prefers-contrast: high) {
+  :root {
+    --color-fg-primary: #FFFFFF;
+    --color-fg-secondary: #E5E7EB;
+    --color-fg-muted: #D1D5DB;
+    --color-border: #4B5563;
+    --color-border-strong: #9CA3AF;
+    --color-accent: #EF4444;
+    --color-accent-hover: #F87171;
+  }
+}
+
+/* ─── Focus Visible ────────────────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+/* Remove outline for mouse users, keep for keyboard */
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* ─── Selection ────────────────────────────────────────────────────── */
+::selection {
+  background-color: var(--color-accent-muted);
+  color: var(--color-fg-primary);
+}
+
+/* ─── Scrollbar ────────────────────────────────────────────────────── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: var(--color-border-strong);
+  border-radius: var(--radius-full);
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-fg-muted);
+}
+
+/* ─── Print Styles ─────────────────────────────────────────────────── */
+@media print {
+  :root {
+    --color-bg-primary: #FFFFFF;
+    --color-fg-primary: #000000;
+    --color-fg-secondary: #333333;
+    --color-accent: #C7152B;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.75em;
+    color: #666;
   }
 }

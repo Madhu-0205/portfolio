@@ -16,18 +16,18 @@ const FALLBACK_GITHUB_DATA = [
   },
   {
     name: "railway-ai",
-    description: "Decision-support optimizer resolving simulated rail signal deadlocks with A* search. Smart India Hackathon 2025 Grand Finale Runner-Up. TECH: Python, FastAPI, A* Heuristics, React.",
+    description: "Advisory decision-support prototype for simulated rail conflicts using CP-SAT scheduling and simulation-measured ranking. Smart India Hackathon 2025 Grand Finale Runner-Up. TECH: Python, FastAPI, OR-Tools, React.",
     language: "Python",
-    topics: ["a-star-search", "traffic-simulation", "fastapi", "sih-2025"],
-    url: "https://github.com/Madhu-0205/railway-ai",
+    topics: ["constraint-programming", "traffic-simulation", "fastapi", "sih-2025"],
+    url: "https://github.com/Madhu-0205/RAILGORITHM",
     homepageUrl: null
   },
   {
     name: "jobnest",
-    description: "Hyperlocal gig-matching index using PostGIS proximity queries. Prototype validated with student peers; foundation for CampusConnect. TECH: Python, PostgreSQL, PostGIS, React, Leaflet.",
-    language: "Python",
-    topics: ["python", "postgresql", "postgis", "gig-economy", "react"],
-    url: "https://github.com/Madhu-0205/jobnest",
+    description: "Hyperlocal gig discovery demo using MapLibre GL, browser geolocation, radius filters, and a REST geospatial search endpoint. TECH: Next.js, MapLibre, React.",
+    language: "TypeScript",
+    topics: ["nextjs", "maplibre", "geospatial", "gig-economy", "react"],
+    url: "https://github.com/Madhu-0205/JobNest",
     homepageUrl: null
   },
   {

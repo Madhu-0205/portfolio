@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Madhu Valurouthu — Creative Developer & AI Product Builder";
+export const alt = "Madhu Valurouthu — Software Engineer & AI Product Builder";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -14,8 +14,8 @@ export default function OpengraphImage() {
           display: "flex",
           flexDirection: "column",
           justifyContent: "space-between",
-          backgroundColor: "#050507",
-          color: "#f5f4f0",
+          backgroundColor: "#050505",
+          color: "#FAFAFA",
           padding: "72px",
           fontFamily: "system-ui, sans-serif",
         }}
@@ -27,7 +27,7 @@ export default function OpengraphImage() {
               width: 10,
               height: 10,
               borderRadius: 5,
-              backgroundColor: "#ff4d2e",
+              backgroundColor: "#C7152B",
               display: "flex",
             }}
           />
@@ -36,7 +36,7 @@ export default function OpengraphImage() {
               fontSize: 24,
               letterSpacing: "0.28em",
               textTransform: "uppercase",
-              color: "#a8a8ad",
+              color: "#9CA3AF",
               display: "flex",
             }}
           >
@@ -49,7 +49,7 @@ export default function OpengraphImage() {
           <div
             style={{
               fontSize: 92,
-              fontWeight: 700,
+              fontWeight: 800,
               letterSpacing: "-0.03em",
               lineHeight: 1,
               display: "flex",
@@ -60,12 +60,12 @@ export default function OpengraphImage() {
           <div
             style={{
               fontSize: 36,
-              color: "#22d3ee",
+              color: "#C7152B",
               letterSpacing: "0.04em",
               display: "flex",
             }}
           >
-            I turn ambitious ideas into working products.
+            I build AI products and backend systems that solve real problems.
           </div>
         </div>
 
@@ -80,7 +80,7 @@ export default function OpengraphImage() {
             textTransform: "uppercase",
           }}
         >
-          <div style={{ display: "flex" }}>Creative Developer</div>
+          <div style={{ display: "flex" }}>Software Engineer</div>
           <div style={{ display: "flex" }}>AI Product Builder</div>
           <div style={{ display: "flex" }}>github.com/Madhu-0205</div>
         </div>
